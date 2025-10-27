@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+/*ESTILOS PARA EL CONTENEDOR DE CATEGORIAS*/
+.contenedor-categorias{
+    /*border: solid black 1px;*/
+    text-align: center;
+    margin-left: 260px;
+    margin-right: 260px;
+    background-color: #88A47C;
+    padding: 20px;
+    margin-top: -270px;
+    z-index: 10;
+    position: relative;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.img-cat{
+    position: relative;
+    z-index: 1;
+}
+.img-cat img{
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    opacity: 80%;
+}
+.encabezado .titulo p{
+    font-size: 24px;
+    font-weight: 600;
+    position: relative;
+    color: #1C315E;
+}
+.pie .subtitulo h3{
+    font-size: 38px;
+    margin-top: 10px;
+}
+.sector-categorias{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+.div-categoria{
+    margin: 10px;
+    text-align: center;
+}
+.div-categoria figure img{
+    width: 88px;
+    height: 88px;
+    background-color: #FFFFFE;
+    padding: 10px;
+    border-radius: 10%;
+    border: solid #a1cb90 6px;
+    transition: transform 0.3s ease-in-out;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.div-categoria figure a:hover img{
+    transform: scale(1.1);
+
+}
+.div-categoria h3 a{
+    text-decoration: none;
+    font-size: 16px;
+    margin-top: 5px;
+    display: block;
+    color: #1C315E;
+    font-weight: 500;
+}
+
+/*ESTILO DE LOS PRODUCTOS RECOMENDADOS*/
+section .recomendados{
+    background-color:#FFFFFE;
+    padding: 20px;
+}
+.titulo-catalogo{
+    margin-top: 15px;
+    margin-bottom: 0px;
+    color:#1C315E;
+    border-bottom: solid #1C315E 4px;
+}
+.imagen-categoria{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    opacity: 69%;
+    z-index: 1;
+}
+.catalogo{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 25px;
+    margin-left: 20px;
+    margin-top: 60px;
+}
+.producto{
+    /*border: 1px solid #442C25;*/
+    background-color: #FFFFFE;
+    border-radius: 8px;
+    padding: 10px;
+    width: calc(25% - 20px);
+    box-shadow:0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+    text-align: center;
+}
+.producto:hover{
+    transform: scale(1.05);
+}
+.producto .imagen img{
+    width: 100%;
+    border-radius: 8px;
+    object-fit: cover;
+    height: 400px;
+}
+.producto h3{
+    font-size: 22px;
+    font-weight:500;
+    margin: 10px 0;
+    color: #1C315E;
+}
+.producto p{
+    font-size: 21px;
+    color: #333;
+    font-weight: bold;
+    margin: 5px 0;
+    color: #1c315eda;
+}
+.anadir{
+    background-color: #88A47C;
+    border: none;
+    padding: 10px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    color: #1C315E;
+}
+.anadir:hover {
+    background-color: #1C5403;
+    color: #f9f9f9;
+}

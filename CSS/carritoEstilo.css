@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+#cart-icon{
+    /*border: solid black 1px;*/
+    display: flex;
+    align-items: center;
+    position: relative;
+    text-decoration: none;
+    cursor: pointer;
+}
+#cart-icon img{
+    height: 40px;
+}
+#cart-count{
+    position: absolute;
+    top: -5px;
+    right: 20px;
+    background-color: #88A47C;
+    color: #1C315E;
+    border-radius: 50%;
+    padding: 2px 5px;
+    font-size: 12px;
+}
+#cart-text{
+    margin-right: 35px;
+    margin-left: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: auto;
+    top: 0;
+    right: 0;
+    width: 45%;
+    height: 100%;
+    background-color: rgba(245, 224, 203, 0.5);
+}
+.modal-content {
+    background-color: #f1eed6;
+    border-left: 1px solid #88A47C;
+    margin: 0;
+    padding: 10px;
+    width: 100%;
+    height: 100%;
+    max-width: 1200px;
+    border-radius: 0;
+}
+.close {
+    color: #246904;
+    float: right;
+    font-size: 30px;
+    font-weight: normal;
+}
+.close:hover,
+.close:focus {
+    color: #102f02;
+    text-decoration: none;
+    cursor: pointer;
+}
+.producto:hover {
+    overflow: hidden;
+    transform: scale(1.1);
+    border-color: rgb(95, 95, 95);
+    box-shadow: 0 0 15px rgb(92, 92, 92);
+}
+#cart-items {
+    max-height: 84%;
+    overflow-y: auto;
+}
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px;
+    border-bottom: 1px solid #88A47C;
+    width: 100%;
+    box-sizing: border-box;
+}
+.cart-item img {
+    object-position: center;
+    width: 120px;
+    height: 120px;
+    margin-right: 10px;
+}
+.cart-item h3 {
+    margin: 0;
+    font-weight: 600;
+    padding: 0px;
+    font-size: 14px;
+    max-width: 90px;
+    color:#1C315E;
+}
+.cart-item p {
+    margin-left: 5px;
+    margin-right: 5px;
+    font-size: 12px;
+    max-width: 150px;
+    font-weight: 600;
+    color:#1C315E;
+}
+.cart-item .unit-price {
+    font-size: 14px;
+    color: #1C5403;
+    font-weight: 500;
+}
+.cantidad-carrito {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.decrementar-carrito {
+    background-color: #8CB47B;
+    color: #000000;
+    border: none;
+    padding: 1px 10px;
+    font-size: 20px;
+    cursor: pointer;
+    max-width: 150px;
+}
+.incrementar-carrito {
+    background-color: #1C5403;
+    color: #FFFFFE;
+    border: none;
+    padding: 1px 10px;
+    font-size: 20px;
+    cursor: pointer;
+    max-width: 150px;
+}
+.cantidad-input-carrito {
+    width: 40px;
+    text-align: center;
+    font-size: 15px;
+    padding: 2px;
+    margin: 0 5px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.remove-item {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: #1C5403;
+}
+.remove-item i {
+    font-size: 20px;
+}
+.remove-item:hover {
+    color: #6f0703;
+}
+#finalizar-compra {
+    margin-top: 10px;
+    background-color: #88A47C;
+    color: #1C315E;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    padding: 4px;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 5px;
+}
+#finalizar-compra:hover {
+    background-color: #1C5403;
+    color: #FFFFFE;
+}
+#vaciar-carrito {
+    margin-top: 10px;
+    background-color: #a1b9ed;
+    color: #1C315E;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    padding: 4px;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 5px;
+}
+#vaciar-carrito:hover {
+    background-color: #1C315E;
+    color: #FFFFFE;
+}
+#total {
+    font-size: 20px;
+    color: #1C315E;
+    font-weight: 500;
+}
+#total-price {
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: 15px;
+}
